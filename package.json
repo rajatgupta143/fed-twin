@@ -1,0 +1,13 @@
+{
+  "name": "fedtwin-sc-defense",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/server.test.mjs",
+    "check": "node --check server.mjs && for f in public/js/*.js public/js/components/*.js public/js/screens/*.js; do node --check \"$f\" || exit 1; done"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

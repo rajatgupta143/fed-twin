@@ -1,0 +1,77 @@
+:root {
+  /* Institutional Anchor & Chrome */
+  --oceanic-navy: #002244;
+  --on-oceanic-navy: #ffffff;
+  --action-blue: #0071bc;
+  --on-action-blue: #ffffff;
+  --cyan-accent: #009fda;
+  --cool-alabaster: #f5f7fa;
+
+  /* Light Surface Tokens */
+  --primary: #0071bc;
+  --on-primary: #ffffff;
+  --primary-container: #e9f1ff;
+  --on-primary-container: #003258;
+  --secondary: #002244;
+  --on-secondary: #ffffff;
+  --secondary-container: #ebf1ff;
+  --on-secondary-container: #143154;
+  --tertiary: #005b7f;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #e4f3ff;
+  --on-tertiary-container: #00344b;
+
+  --surface: #f5f7fa;
+  --surface-dim: #e5eeff;
+  --surface-bright: #ffffff;
+  --surface-lowest: #ffffff;
+  --surface-low: #f8fafc;
+  --surface-container: #eff4ff;
+  --surface-high: #e5eeff;
+  --surface-highest: #dce3ef;
+
+  --on-surface: #0b1c30;
+  --on-surface-variant: #404751;
+  --outline: #717882;
+  --outline-variant: #dce3ef;
+
+  /* Semantic Status */
+  --success: #006a63;
+  --on-success: #ffffff;
+  --success-container: #e6f4f1;
+  --on-success-container: #00201d;
+
+  --warning: #904d00;
+  --on-warning: #ffffff;
+  --warning-container: #fef3c7;
+  --on-warning-container: #4d2600;
+
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+
+  /* Typography */
+  --font-headline: "Red Hat Display", "Avenir Next", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Commissioner", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Red Hat Mono", "SF Mono", Menlo, ui-monospace, monospace;
+
+  /* Spacing Grid (4px / 8px) */
+  --gutter-xs: 4px;
+  --gutter-sm: 8px;
+  --gutter-md: 16px;
+  --gutter-lg: 24px;
+  --gutter-xl: 32px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  /* Elevation & Motion */
+  --shadow-card: 0 1px 3px rgba(0, 34, 68, 0.04);
+  --shadow-modal: 0 20px 48px rgba(0, 34, 68, 0.22);
+  --ease-state: 120ms ease-out;
+}
